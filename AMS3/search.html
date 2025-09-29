@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tìm kiếm sản phẩm — MyShop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo"><i class="fa-solid fa-bolt"></i> MyShop</h1>
+      <nav class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="search.html">Sản phẩm</a>
+        <a href="cart.html">Giỏ hàng</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='search.html'">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count-2">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero / Page Title -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Tìm kiếm sản phẩm</h1>
+        <p>Khám phá tất cả sản phẩm của chúng tôi và chọn theo danh mục yêu thích.</p>
+      </div>
+    </section>
+
+    <!-- Search & Category Filter -->
+    <main class="container">
+      <!-- Search Filter -->
+      <div class="search-filter">
+        <div class="search-box-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="search-box" placeholder="Tìm sản phẩm..." />
+        </div>
+        <div class="category-buttons">
+          <button data-category="all" class="active">Tất cả</button>
+          <button data-category="goi">Gối</button>
+          <button data-category="sofa">Sofa</button>
+          <button data-category="trang-tri">Nệm</button>
+        </div>
+      </div>
+
+
+      <!-- Product Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- 12 sản phẩm mẫu -->
+        <article class="card" data-category="goi">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Gối 1">
+            </div>
+            <div class="card-body">
+              <h4>Gối trang trí 1</h4>
+              <p class="card-price">350.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="goi">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Gối 2">
+            </div>
+            <div class="card-body">
+              <h4>Gối trang trí 2</h4>
+              <p class="card-price">420.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="goi">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Gối 3">
+            </div>
+            <div class="card-body">
+              <h4>Gối trang trí 3</h4>
+              <p class="card-price">380.000₫</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="card" data-category="sofa">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Sofa 1">
+            </div>
+            <div class="card-body">
+              <h4>Sofa hiện đại 1</h4>
+              <p class="card-price">5.200.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="sofa">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Sofa 2">
+            </div>
+            <div class="card-body">
+              <h4>Sofa hiện đại 2</h4>
+              <p class="card-price">4.800.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="sofa">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Sofa 3">
+            </div>
+            <div class="card-body">
+              <h4>Sofa hiện đại 3</h4>
+              <p class="card-price">6.100.000₫</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="card" data-category="trang-tri">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp"
+                alt="Trang trí 1"></div>
+            <div class="card-body">
+              <h4>Trang trí bàn 1</h4>
+              <p class="card-price">120.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="trang-tri">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp"
+                alt="Trang trí 2"></div>
+            <div class="card-body">
+              <h4>Trang trí bàn 2</h4>
+              <p class="card-price">150.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="trang-tri">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp"
+                alt="Trang trí 3"></div>
+            <div class="card-body">
+              <h4>Trang trí bàn 3</h4>
+              <p class="card-price">180.000₫</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="card" data-category="goi">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Gối 4">
+            </div>
+            <div class="card-body">
+              <h4>Gối trang trí 4</h4>
+              <p class="card-price">390.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="sofa">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp" alt="Sofa 4">
+            </div>
+            <div class="card-body">
+              <h4>Sofa hiện đại 4</h4>
+              <p class="card-price">5.900.000₫</p>
+            </div>
+          </a>
+        </article>
+        <article class="card" data-category="trang-tri">
+          <a href="product.html">
+            <div class="card-media"><img src="image/brushed-cotton-euro-sham_dusk_lightbox_cpg_15864.webp"
+                alt="Trang trí 4"></div>
+            <div class="card-body">
+              <h4>Trang trí bàn 4</h4>
+              <p class="card-price">200.000₫</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top container">
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Search</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Shipping Details</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Orders & Returns</a></li>
+            <li><a href="#">Store Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li>Địa chỉ: 123 Đường Xanh, TP</li>
+            <li>Hotline: 0123 456 789</li>
+            <li>Email: <a href="mailto:info@myshop.test">info@myshop.test</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <div>&copy; 2025 MyShop</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js" async></script>
+  <script>
+    // Filter by category
+    const buttons = document.querySelectorAll('.category-buttons button');
+    const cards = document.querySelectorAll('.products-grid .card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.category;
+        cards.forEach(card => {
+          if (cat === 'all' || card.dataset.category === cat) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Search box filter
+    const searchBox = document.getElementById('search-box');
+    searchBox.addEventListener('input', () => {
+      const query = searchBox.value.toLowerCase();
+      cards.forEach(card => {
+        const title = card.querySelector('h4').textContent.toLowerCase();
+        if (title.includes(query)) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+    // Scroll effect header
+const header = document.querySelector('.header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 10);
+});
+
+// Category buttons
+const categoryButtons = document.querySelectorAll('.category-buttons button');
+categoryButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    categoryButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat = btn.dataset.category;
+    document.querySelectorAll('.card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'block' : 'none';
+    });
+  });
+});
+
+  </script>
+</body>
+
+</html>

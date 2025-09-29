@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giỏ hàng — MyShop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo"><i class="fa-solid fa-bolt"></i> MyShop</h1>
+      <nav class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="search.html">Sản phẩm</a>
+        <a href="cart.html">Giỏ hàng</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='search.html'">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">3</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero / Page Title -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Giỏ hàng của bạn</h1>
+        <p>Kiểm tra các sản phẩm bạn đã thêm và tiến hành thanh toán.</p>
+      </div>
+    </section>
+
+    <!-- Cart Table -->
+    <main class="container">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Sản phẩm</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Tổng</th>
+            <th>Xóa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cart-product">
+              <img src="image/berber-pillow-cover_default_feature.webp" alt="Gối trang trí 1">
+              <span>Gối trang trí 1</span>
+            </td>
+            <td>300.000₫</td>
+            <td>
+              <input type="number" value="1" min="1">
+            </td>
+            <td>300.000₫</td>
+            <td><button class="remove-btn"><i class="fa-solid fa-trash"></i></button></td>
+          </tr>
+          <tr>
+            <td class="cart-product">
+              <img src="image/berber-pillow-cover_default_feature.webp" alt="Sofa hiện đại 2">
+              <span>Sofa hiện đại 2</span>
+            </td>
+            <td>4.600.000₫</td>
+            <td>
+              <input type="number" value="1" min="1">
+            </td>
+            <td>4.600.000₫</td>
+            <td><button class="remove-btn"><i class="fa-solid fa-trash"></i></button></td>
+          </tr>
+          <tr>
+            <td class="cart-product">
+              <img src="image/berber-pillow-cover_default_feature.webp" alt="Trang trí bàn 2">
+              <span>Trang trí bàn 2</span>
+            </td>
+            <td>100.000₫</td>
+            <td>
+              <input type="number" value="1" min="1">
+            </td>
+            <td>100.000₫</td>
+            <td><button class="remove-btn"><i class="fa-solid fa-trash"></i></button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h3>Tổng cộng: 5.000.000₫</h3>
+        <a href="checkout.html" class="btn primary no-underline">Tiến hành thanh toán</a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top container">
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Search</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Shipping Details</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Orders & Returns</a></li>
+            <li><a href="#">Store Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li>Địa chỉ: 123 Đường Xanh, TP</li>
+            <li>Hotline: 0123 456 789</li>
+            <li>Email: <a href="mailto:info@myshop.test">info@myshop.test</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <div>&copy; 2025 MyShop</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scroll effect header -->
+  <script>
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+</body>
+
+</html>

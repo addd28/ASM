@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyShop — Trang chủ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo"><i class="fa-solid fa-bolt"></i> MyShop</h1>
+      <nav class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="search.html">Sản phẩm</a>
+        <a href="cart.html">Giỏ hàng</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="location.href='search.html'">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" onclick="location.href='cart.html'">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Chào mừng đến MyShop</h1>
+        <p>Khám phá những sản phẩm chất lượng, thân thiện môi trường.</p>
+        <a href="search.html" class="btn primary no-underline">Xem tất cả sản phẩm</a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <main class="container">
+      <section class="featured-products">
+        <h2 class="section-title">Sản phẩm nổi bật</h2>
+        <div class="products-grid">
+          <!-- Demo 12 sản phẩm -->
+          <article class="card">
+            <a href="product.html">
+              <div class="card-media">
+                <img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa">
+                <div class="card-overlay">
+                  <button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                  <button class="overlay-btn"><i class="fa-solid fa-eye"></i></button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h4>Gối mini thiết kế dùng với sofa</h4>
+                <p class="card-price">420.000₫</p>
+              </div>
+            </a>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <div class="card-media">
+                <img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa">
+                <div class="card-overlay">
+                  <button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                  <button class="overlay-btn"><i class="fa-solid fa-eye"></i></button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h4>Gối mini thiết kế dùng với sofa</h4>
+                <p class="card-price">520.000₫</p>
+              </div>
+            </a>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <div class="card-media">
+                <img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa">
+                <div class="card-overlay">
+                  <button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button>
+                  <button class="overlay-btn"><i class="fa-solid fa-eye"></i></button>
+                </div>
+              </div>
+              <div class="card-body">
+                <h4>Gối mini thiết kế dùng với sofa</h4>
+                <p class="card-price">380.000₫</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Copy thêm cho đủ 12 sản phẩm -->
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">490.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">350.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">600.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">420.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">520.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">380.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">490.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">350.000₫</p></div></a></article>
+          <article class="card"><a href="product.html"><div class="card-media"><img src="image/berber-pillow-cover_default_feature.webp" alt="Gối mini thiết kế dùng với sofa"><div class="card-overlay"><button class="overlay-btn"><i class="fa-solid fa-cart-plus"></i></button><button class="overlay-btn"><i class="fa-solid fa-eye"></i></button></div></div><div class="card-body"><h4>Gối mini thiết kế dùng với sofa</h4><p class="card-price">600.000₫</p></div></a></article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top container">
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Search</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Shipping Details</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Orders & Returns</a></li>
+            <li><a href="#">Store Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li>Địa chỉ: 123 Đường Xanh, TP</li>
+            <li>Hotline: 0123 456 789</li>
+            <li>Email: <a href="mailto:info@myshop.test">info@myshop.test</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <div>&copy; 2025 MyShop</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
